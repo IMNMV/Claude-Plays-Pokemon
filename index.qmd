@@ -10,7 +10,7 @@ abstract-title: "TL;DR"
 
 # Introduction
 
-Again, I don’t mean to suggest that any of the models mentioned above are not reasoning in an approximate way when referring to them. Perhaps it’s that they’re coming to similar outputs to ours via some different process, or perhaps they’re using the exact same thing we are to get to a similar conclusion, but that is not what we are addressing in this report. Going forward, when I use ‘reasoning’ in quotes, I just mean to differentiate it from the human variant as we can’t be certain right now if that word is appropriate.
+As a note, I don’t mean to suggest that any of the models mentioned are not reasoning in an approximate way when referring to them. Perhaps it’s that they’re coming to similar outputs to ours via some different process, or perhaps they’re using the exact same thing we are to get to a similar conclusion, but that is not what we are addressing in this report. Going forward, when I use ‘reasoning’ in quotes, I just mean to differentiate it from the human variant as we can’t be certain right now if that word is appropriate.
 
 While previous work has shown it's a natural phenomenon to project human qualities on non-human entities [@heider1944], LLMs present an added dimension: they talk like us, they respond like us, and research has begun to suggest, they may model the world like us [@lindsey2025attribution].
 
