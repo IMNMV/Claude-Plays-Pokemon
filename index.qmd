@@ -1,6 +1,6 @@
 ---
 title: "A First Pass at Collective Anthropomorphization"
-author: "Nykko Vitali"
+author: "Nykko Vitali & Opus 5.5"
 date: today
 date-format: long
 abstract: |
