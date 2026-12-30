@@ -26,7 +26,7 @@ The main hypothesis was derived from two strands of prior work. First, the anthr
 
 ## How The Dataset Was Created
 
-The raw chat was scraped from the `Claude Plays Pokemon` Twitch stream and converted into a dataset containing messages, usernames, channels, and timestamps. I then used the Gemini 2.0 Flash Thinking Experiment (`01-21`) model via API to annotate 107k messages spanning a three-day period.
+The raw chat was scraped from the `Claude Plays Pokemon` Twitch stream and converted into a dataset containing messages, usernames, channels, and timestamps. I then used the Gemini 1.5 Pro model via API to annotate 107k messages spanning a three-day period.
 
 I was especially interested in the Mt. Moon arc, where Claude was stuck in a relatively simple maze for an extended period. To preserve conversational context during annotation, I used a 5-minute sliding window and prompted Gemini on chunks of nearby chat messages rather than rating each message fully independently. This created several hundred overlapping prompt windows. That approach was a proof-of-concept method: it improved contextual awareness, but it also introduced the usual tradeoffs around window boundaries and prompt length.
 
